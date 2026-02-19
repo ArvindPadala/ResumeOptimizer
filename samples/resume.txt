@@ -1,0 +1,27 @@
+John Doe
+Software Engineer
+john.doe@email.com | 123-456-7890 | github.com/johndoe
+
+Summary:
+passionate software engineer with 4 years of experience building web applications. Skilled in Python and Django. Love solving complex problems and learning new technologies.
+
+Skills:
+- Languages: Python, JavaScript, SQL
+- Frameworks: Django, Flask, React
+- Tools: Git, Docker, Postman
+- Databases: PostgreSQL, MySQL
+
+Experience:
+Software Engineer | Alpha Solutions | 2021 - Present
+- Developed backend services using Python and Django.
+- Managed database migrations and optimized queries.
+- Worked with the frontend team to implement new features.
+- Fixed bugs and improved application stability.
+
+Junior Developer | Beta Tech | 2019 - 2021
+- Assisted in building web applications using Flask.
+- Wrote scripts to automate daily tasks.
+- Collaborated with senior developers on code reviews.
+
+Education:
+B.S. Computer Science | State University | 2019
